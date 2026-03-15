@@ -1,0 +1,27 @@
+{
+  "expo": {
+    "name": "Side Quest Log",
+    "slug": "side-quest-logger",
+    "version": "1.0.0",
+    "sdkVersion": "54.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#F5ECD7"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#F5ECD7"
+      },
+      "package": "com.sidequestlogger.app"
+    },
+    "platforms": [
+      "android"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "bf7d87fe-17b7-4904-a1f4-0bf6a2031e63"
+      }
+    }
+  }
+}
