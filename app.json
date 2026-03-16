@@ -1,27 +1,24 @@
 {
   "expo": {
     "name": "Side Quest Log",
-    "slug": "side-quest-logger",
+    "slug": "side-quest-log",
     "version": "1.0.0",
     "sdkVersion": "54.0.0",
     "orientation": "portrait",
+    "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
     "splash": {
+      "image": "./assets/icon.png",
+      "resizeMode": "contain",
       "backgroundColor": "#F5ECD7"
     },
     "android": {
       "adaptiveIcon": {
-        "backgroundColor": "#F5ECD7"
+        "foregroundImage": "./assets/icon.png",
+        "backgroundColor": "#C1623F"
       },
-      "package": "com.sidequestlogger.app"
+      "package": "com.sidequestlog.app"
     },
-    "platforms": [
-      "android"
-    ],
-    "extra": {
-      "eas": {
-        "projectId": "bf7d87fe-17b7-4904-a1f4-0bf6a2031e63"
-      }
-    }
+    "platforms": ["android"]
   }
 }
